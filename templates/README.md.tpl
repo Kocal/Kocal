@@ -1,5 +1,9 @@
 ### Hey 👋
 
+I'm Hugo, a full-stack web developer from Lyon, France, building things since 2009, mostly in PHP and JavaScript. I work at [@bakslashHQ](https://github.com/bakslashHQ), and I've been a member of the Symfony UX Core Team since August 2024. I maintain [Symfony UX](https://github.com/symfony/ux), [Symfony Reprise](https://github.com/symfony/reprise), [Webpack Encore](https://github.com/symfony/webpack-encore) and [IgorPHP](https://github.com/igor-php/igor-php).
+
+I write about this work on [my blog](https://hugo.alliau.me/blog). I also go to as many PHP and Symfony conferences and meetups as I can, like [SymfonyLive and SymfonyCon](https://live.symfony.com/), [API Platform Con](https://api-platform.com/con/) and the [AFUP Lyon](https://lyon.afup.org/) meetups, so if you see me there, come say hi!
+
 #### 👷 My recent pull requests
 {{range recentPullRequests 20}}
 - ![](./assets/pr-{{ .State | toLower }}.svg) [{{.Title}}]({{.URL}}) on [{{.Repo.Name}}]({{.Repo.URL}}) ({{humanize .CreatedAt}})
@@ -12,8 +16,10 @@
 
 #### 📫 How to reach me
 
-- Twitter/X: https://twitter.com/HugoAlliaume
 - Website: https://hugo.alliau.me
+- Twitter/X: https://twitter.com/HugoAlliaume
+- Bluesky: https://bsky.app/profile/hugo.alliau.me
+- Mastodon: https://mastodon.social/@Kocal
 
 ---
 
