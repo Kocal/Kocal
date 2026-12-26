@@ -1,27 +1,31 @@
 ### Hey 👋
 
+I'm Hugo, a full-stack web developer from Lyon, France, building things since 2009, mostly in PHP and JavaScript. I work at [@bakslashHQ](https://github.com/bakslashHQ), and I've been a member of the Symfony UX Core Team since August 2024. I maintain [Symfony UX](https://github.com/symfony/ux), [Symfony Reprise](https://github.com/symfony/reprise), [Webpack Encore](https://github.com/symfony/webpack-encore) and [IgorPHP](https://github.com/igor-php/igor-php).
+
+I write about this work on [my blog](https://hugo.alliau.me/blog). I also go to as many PHP and Symfony conferences and meetups as I can, like [SymfonyLive and SymfonyCon](https://live.symfony.com/), [API Platform Con](https://api-platform.com/con/) and the [AFUP Lyon](https://lyon.afup.org/) meetups, so if you see me there, come say hi!
+
 #### 👷 My recent pull requests
 
+- ![](./assets/pr-open.svg) [Add the public-api skill](https://github.com/symfony/skills/pull/3) on [symfony/skills](https://github.com/symfony/skills) (today)
+- ![](./assets/pr-merged.svg) [chore(deps): corriger les failles de sécurité Composer](https://github.com/Kocal/hugo.alliau.me/pull/162) on [Kocal/hugo.alliau.me](https://github.com/Kocal/hugo.alliau.me) (today)
+- ![](./assets/pr-merged.svg) [perf(assets): précharger les scripts et la police Inter](https://github.com/Kocal/hugo.alliau.me/pull/161) on [Kocal/hugo.alliau.me](https://github.com/Kocal/hugo.alliau.me) (today)
+- ![](./assets/pr-merged.svg) [fix(places): permettre de modifier son choix de cookies depuis la carte](https://github.com/Kocal/hugo.alliau.me/pull/160) on [Kocal/hugo.alliau.me](https://github.com/Kocal/hugo.alliau.me) (today)
+- ![](./assets/pr-merged.svg) [perf(fonts): alléger la police Inter de 85 %](https://github.com/Kocal/hugo.alliau.me/pull/159) on [Kocal/hugo.alliau.me](https://github.com/Kocal/hugo.alliau.me) (today)
+- ![](./assets/pr-merged.svg) [feat(analytics): demander l&#39;accord du visiteur avant Google Analytics](https://github.com/Kocal/hugo.alliau.me/pull/158) on [Kocal/hugo.alliau.me](https://github.com/Kocal/hugo.alliau.me) (today)
+- ![](./assets/pr-merged.svg) [feat(seo): enrichir les métadonnées de partage et les données structurées](https://github.com/Kocal/hugo.alliau.me/pull/157) on [Kocal/hugo.alliau.me](https://github.com/Kocal/hugo.alliau.me) (today)
+- ![](./assets/pr-merged.svg) [fix(blog): afficher les articles dès leur publication](https://github.com/Kocal/hugo.alliau.me/pull/156) on [Kocal/hugo.alliau.me](https://github.com/Kocal/hugo.alliau.me) (today)
+- ![](./assets/pr-merged.svg) [chore(deps): corriger les failles de sécurité npm](https://github.com/Kocal/hugo.alliau.me/pull/155) on [Kocal/hugo.alliau.me](https://github.com/Kocal/hugo.alliau.me) (today)
+- ![](./assets/pr-open.svg) [[Copy] Stop missing files and refresh them in dev](https://github.com/symfony/reprise/pull/222) on [symfony/reprise](https://github.com/symfony/reprise) (today)
+- ![](./assets/pr-open.svg) [[Docs] Fix the manifestKeyPrefix example of the CDN setup](https://github.com/symfony/reprise/pull/221) on [symfony/reprise](https://github.com/symfony/reprise) (today)
+- ![](./assets/pr-open.svg) [[Docs] Explain how to allow another origin on the dev server](https://github.com/symfony/reprise/pull/220) on [symfony/reprise](https://github.com/symfony/reprise) (today)
+- ![](./assets/pr-merged.svg) [[Entrypoints] Log missing files and entries when strict mode is off](https://github.com/symfony/reprise/pull/219) on [symfony/reprise](https://github.com/symfony/reprise) (today)
+- ![](./assets/pr-merged.svg) [[Entrypoints] Name the file in invalid entrypoints.json errors](https://github.com/symfony/reprise/pull/218) on [symfony/reprise](https://github.com/symfony/reprise) (today)
+- ![](./assets/pr-merged.svg) [[Vite] List the stylesheet of builds without CSS code splitting](https://github.com/symfony/reprise/pull/217) on [symfony/reprise](https://github.com/symfony/reprise) (today)
+- ![](./assets/pr-merged.svg) [fix: améliorer le focus clavier, la photo du CV, le RSS et les tags](https://github.com/Kocal/hugo.alliau.me/pull/154) on [Kocal/hugo.alliau.me](https://github.com/Kocal/hugo.alliau.me) (today)
 - ![](./assets/pr-merged.svg) [[Toolkit] Show the diff of `ux:install` when the Git config has a conditional include](https://github.com/symfony/ux/pull/4563) on [symfony/ux](https://github.com/symfony/ux) (2 days ago)
 - ![](./assets/pr-open.svg) [[Core] Add symfony/ux-core to share PHP code between UX packages](https://github.com/symfony/ux/pull/4552) on [symfony/ux](https://github.com/symfony/ux) (4 days ago)
 - ![](./assets/pr-merged.svg) [Update AGENTS.md and skills (`/doctor prompt-audit` on Opus 5.6)](https://github.com/symfony/ux/pull/4550) on [symfony/ux](https://github.com/symfony/ux) (4 days ago)
 - ![](./assets/pr-merged.svg) [[Toolkit] Rebuild the stylesheets before updating the screenshots](https://github.com/symfony/ux/pull/4549) on [symfony/ux](https://github.com/symfony/ux) (4 days ago)
-- ![](./assets/pr-merged.svg) [[Tests] Make the Rsbuild Stimulus watch test reliable](https://github.com/symfony/reprise/pull/214) on [symfony/reprise](https://github.com/symfony/reprise) (5 days ago)
-- ![](./assets/pr-merged.svg) [[Rsbuild] Load development-mode build files from publicPath](https://github.com/symfony/reprise/pull/213) on [symfony/reprise](https://github.com/symfony/reprise) (5 days ago)
-- ![](./assets/pr-merged.svg) [[Tests] Check attribute maps without relying on the schema definition name](https://github.com/symfony/reprise/pull/212) on [symfony/reprise](https://github.com/symfony/reprise) (5 days ago)
-- ![](./assets/pr-merged.svg) [[Toolkit] Sync the Flowbite kits with their upstream references](https://github.com/symfony/ux/pull/4548) on [symfony/ux](https://github.com/symfony/ux) (5 days ago)
-- ![](./assets/pr-merged.svg) [Build the five release binaries in parallel](https://github.com/igor-php/igor-php/pull/196) on [igor-php/igor-php](https://github.com/igor-php/igor-php) (5 days ago)
-- ![](./assets/pr-merged.svg) [ci: pin GitHub Actions and configure Dependabot and zizmor](https://github.com/igor-php/igor-php/pull/194) on [igor-php/igor-php](https://github.com/igor-php/igor-php) (5 days ago)
-- ![](./assets/pr-merged.svg) [Install the Puppeteer browser with pnpm exec in the CI](https://github.com/symfony/webpack-encore/pull/1585) on [symfony/webpack-encore](https://github.com/symfony/webpack-encore) (6 days ago)
-- ![](./assets/pr-open.svg) [Allow any version of the packages only used by their loader](https://github.com/symfony/webpack-encore/pull/1584) on [symfony/webpack-encore](https://github.com/symfony/webpack-encore) (6 days ago)
-- ![](./assets/pr-open.svg) [[LiveComponent] Compute at cache warmup which props a LiveAction reads or writes](https://github.com/symfony/ux/pull/4540) on [symfony/ux](https://github.com/symfony/ux) (1 week ago)
-- ![](./assets/pr-merged.svg) [Update benchmarks current 3.x vs 3.6.0 vs 3.7.2 vs 3.8.0](https://github.com/symfony/ux/pull/4538) on [symfony/ux](https://github.com/symfony/ux) (1 week ago)
-- ![](./assets/pr-merged.svg) [[Benchmarks] Make bin/bench run again, with and without --against](https://github.com/symfony/ux/pull/4537) on [symfony/ux](https://github.com/symfony/ux) (1 week ago)
-- ![](./assets/pr-merged.svg) [[LiveComponent] Fix two tests that depend on the time they run at](https://github.com/symfony/ux/pull/4536) on [symfony/ux](https://github.com/symfony/ux) (1 week ago)
-- ![](./assets/pr-merged.svg) [[TwigComponent] Skip the mount steps a component has no hook for](https://github.com/symfony/ux/pull/4535) on [symfony/ux](https://github.com/symfony/ux) (1 week ago)
-- ![](./assets/pr-merged.svg) [[TwigComponent] Render the &#34;class&#34; attribute without checking its name](https://github.com/symfony/ux/pull/4534) on [symfony/ux](https://github.com/symfony/ux) (1 week ago)
-- ![](./assets/pr-merged.svg) [fix(auditor): know every audited class before the parallel audit starts](https://github.com/igor-php/igor-php/pull/193) on [igor-php/igor-php](https://github.com/igor-php/igor-php) (1 week ago)
-- ![](./assets/pr-merged.svg) [fix(analyzer): follow an object a destructuring takes out of a property](https://github.com/igor-php/igor-php/pull/192) on [igor-php/igor-php](https://github.com/igor-php/igor-php) (1 week ago)
 
 #### 📜 My recent blog posts (https://hugo.alliau.me/blog)
 
@@ -36,8 +40,10 @@
 
 #### 📫 How to reach me
 
-- Twitter/X: https://twitter.com/HugoAlliaume
 - Website: https://hugo.alliau.me
+- Twitter/X: https://twitter.com/HugoAlliaume
+- Bluesky: https://bsky.app/profile/hugo.alliau.me
+- Mastodon: https://mastodon.social/@Kocal
 
 ---
 
